@@ -23,3 +23,4 @@ RMD_Digging is developed by the MATLAB language. It is aimed to provide pre-proc
 (2) **Liu, Q.**; Huang, W.; Liu, B.; Wang, P.-C.; Chen, H.-B. Gamma Radiation Chemistry of Polydimethylsiloxane Foam in Radiation-Thermal Environments: Experiments and Simulations. ACS Appl. Mat. Interfaces 2021, 13 (34), 41287-41302, DOI: https://doi.org/10.1021/acsami.1c10765.<br>
 (3) C. Li, **Q. Liu**, W. Gong, Z. Zhou, Z. Yao, X. Meng, Study on the atomic scale of thermal and thermo-oxidative degradation of polylactic acid via reactive molecular dynamics simulation, Thermochim. Acta 709 (2022) 179144.<br>
 (4) **Liu, Q.**, RMD_Digging ToolKit, 2020, https://github.com/dadaoqiuzhi/RMD_Digging.<br>
+(5) **Liu, Q.**; Huang, W.; Chen, H. Paving the Way to Simulate and Understand the Radiochemical Damage of Porous Polymer Foam. ACS Materials Letters 2023, 2174-2188. DOI: 10.1021/acsmaterialslett.3c00307.<br>
